@@ -1,0 +1,17 @@
+# Auto Skill Optimizer - Python Dependencies
+
+# Core dependencies
+dataclasses-json>=0.5.7  # Data class serialization
+
+# Optional: For LLM-based evaluation
+# openai>=1.0.0          # OpenAI API (if using GPT for evaluation)
+# anthropic>=0.18.0      # Anthropic API (if using Claude for evaluation)
+
+# Optional: For visualization
+# matplotlib>=3.5.0      # Charts and graphs
+# pandas>=1.4.0          # Data analysis
+
+# Development
+pytest>=7.0.0            # Testing
+black>=22.0.0            # Code formatting
+flake8>=4.0.0            # Linting
